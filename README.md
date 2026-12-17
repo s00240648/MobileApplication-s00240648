@@ -56,3 +56,13 @@ Run unit tests with:
 ./gradlew testDebugUnitTest
 
 Tests cover bug validation, shake detection and light sensor logic.
+
+
+Wireframes
+
+[View wireframes on Penpot](https://design.penpot.app/?screen=viewer&file-id=edf432ae-c0b3-810a-8009-232d074d87a9&page-id=edf432ae-c0b3-810a-8009-232d074d87aa&section=interactions&index=0&share-id=3ce43950-0895-445c-830e-8dcfc1dc3358)
+
+
+Demo
+
+[Watch demo video](https://atlantictu-my.sharepoint.com/:v:/g/personal/s00240648_atu_ie/IQD_VYXi9OFhTqP7dVyw8hOZAc5IllC4q52ugvGOxkuRyaA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MnLMaD)
